@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b1020;
+}
+
+body {
+  background: radial-gradient(1200px 600px at 10% 10%, #11183a 0%, var(--bg) 40%),
+              radial-gradient(1200px 600px at 90% 90%, #0f1a3a 0%, var(--bg) 40%),
+              var(--bg);
+  min-height: 100vh;
+  color: #e6e9f2;
+}
+
+.card {
+  @apply bg-white/10 backdrop-blur rounded-2xl p-6 shadow-xl border border-white/10;
+}
+.btn {
+  @apply px-4 py-2 rounded-xl font-medium bg-white/20 hover:bg-white/30 transition;
+}
+.input {
+  @apply w-full px-4 py-2 rounded-xl bg-white/10 border border-white/20 focus:outline-none focus:ring-2 focus:ring-white/40;
+}
+.link {
+  @apply text-blue-300 hover:underline;
+}
+.table {
+  @apply w-full text-left border-separate border-spacing-y-2;
+}
+.table th, .table td {
+  @apply px-4 py-2;
+}
